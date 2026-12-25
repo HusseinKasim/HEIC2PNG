@@ -1,0 +1,4 @@
+Pillow
+pillow_heif
+Send2Trash
+pathlib

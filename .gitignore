@@ -1,0 +1,8 @@
+# Local use
+main.py
+
+.vscode/*
+build/
+dist/
+
+__pycache__/
